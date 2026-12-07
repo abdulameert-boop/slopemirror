@@ -1,0 +1,78 @@
+{
+ "A": {
+  "30": {
+   "SlopeMirror": {
+    "Log_Freq_HAL": 1.0,
+    "Length": 0.905,
+    "OrthoN_ELP": 0.585,
+    "BigramMean": 0.385,
+    "Syllables": 0.82,
+    "PrevNonword": 0.915,
+    "PlaceboItem": 0.13,
+    "PlaceboTrial": 0.095
+   },
+   "Swamy-robust": {
+    "Log_Freq_HAL": 1.0,
+    "Length": 1.0,
+    "OrthoN_ELP": 0.92,
+    "BigramMean": 0.76,
+    "Syllables": 1.0,
+    "PrevNonword": 1.0,
+    "PlaceboItem": 0.075,
+    "PlaceboTrial": 0.12
+   },
+   "LRT": {
+    "Log_Freq_HAL": 0.95,
+    "Length": 0.95,
+    "OrthoN_ELP": 0.65,
+    "BigramMean": 0.5,
+    "Syllables": 0.95,
+    "PrevNonword": 0.95,
+    "PlaceboItem": 0.0,
+    "PlaceboTrial": 0.0
+   }
+  },
+  "60": {
+   "SlopeMirror": {
+    "Log_Freq_HAL": 1.0,
+    "Length": 0.995,
+    "OrthoN_ELP": 0.87,
+    "BigramMean": 0.69,
+    "Syllables": 0.985,
+    "PrevNonword": 1.0,
+    "PlaceboItem": 0.07,
+    "PlaceboTrial": 0.125
+   },
+   "Swamy-robust": {
+    "Log_Freq_HAL": 1.0,
+    "Length": 1.0,
+    "OrthoN_ELP": 0.99,
+    "BigramMean": 0.97,
+    "Syllables": 1.0,
+    "PrevNonword": 1.0,
+    "PlaceboItem": 0.055,
+    "PlaceboTrial": 0.15
+   },
+   "LRT": {
+    "Log_Freq_HAL": 0.95,
+    "Length": 0.95,
+    "OrthoN_ELP": 0.95,
+    "BigramMean": 0.7,
+    "Syllables": 0.95,
+    "PrevNonword": 0.95,
+    "PlaceboItem": 0.0,
+    "PlaceboTrial": 0.0
+   }
+  }
+ },
+ "covariates": [
+  "Log_Freq_HAL",
+  "Length",
+  "OrthoN_ELP",
+  "BigramMean",
+  "Syllables",
+  "PrevNonword",
+  "PlaceboItem",
+  "PlaceboTrial"
+ ]
+}

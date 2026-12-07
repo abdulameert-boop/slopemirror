@@ -1,0 +1,17 @@
+{
+ "N": 78,
+ "K": 8,
+ "covariates": [
+  "LogFreq",
+  "Length",
+  "OrthoN",
+  "LogBigram",
+  "Syllables",
+  "PrevNonword",
+  "PlaceboItem",
+  "PlaceboTrial"
+ ],
+ "q": 0.1,
+ "split": "random",
+ "sigma2_eps": 0.05278676841927385
+}

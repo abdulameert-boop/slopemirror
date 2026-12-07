@@ -1,0 +1,16 @@
+{
+ "N": 814,
+ "K": 7,
+ "covariates": [
+  "Length",
+  "OrthoN",
+  "BigramLogFreq",
+  "Capitalised",
+  "VowelGroups",
+  "PrevNonword",
+  "_order"
+ ],
+ "q": 0.1,
+ "split": "interleave",
+ "sigma2_eps": 0.08204173251165417
+}

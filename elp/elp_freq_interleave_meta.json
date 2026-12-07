@@ -1,0 +1,17 @@
+{
+ "N": 814,
+ "K": 8,
+ "covariates": [
+  "Log_Freq_HAL",
+  "Length",
+  "OrthoN_ELP",
+  "BigramMean",
+  "Syllables",
+  "PrevNonword",
+  "PlaceboItem",
+  "PlaceboTrial"
+ ],
+ "q": 0.1,
+ "split": "interleave",
+ "sigma2_eps": 0.08033284446495426
+}

@@ -1,0 +1,18 @@
+{
+ "N": 814,
+ "K": 9,
+ "covariates": [
+  "Length",
+  "OrthoN",
+  "BigramLogFreq",
+  "Capitalised",
+  "VowelGroups",
+  "PrevNonword",
+  "PlaceboItem",
+  "PlaceboTrial",
+  "_order"
+ ],
+ "q": 0.1,
+ "split": "block",
+ "sigma2_eps": 0.07932060233308832
+}

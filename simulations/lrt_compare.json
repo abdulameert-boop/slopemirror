@@ -1,0 +1,92 @@
+{
+ "A Baseline (Gaussian, homoscedastic)": {
+  "fdr": {
+   "SlopeMirror (self-normalised)": 0.09400000000000001,
+   "SlopeMirror (Gaussian p-value)": 0.08788888888888889,
+   "Swamy": 0.08236507936507936,
+   "LRT (chi-bar-square)": 0.0726984126984127
+  },
+  "power": {
+   "SlopeMirror (self-normalised)": 0.6711111111111111,
+   "SlopeMirror (Gaussian p-value)": 0.7622222222222222,
+   "Swamy": 0.9644444444444443,
+   "LRT (chi-bar-square)": 0.957777777777778
+  },
+  "sec_per_rep_slopemirror": 0.0038547754287719727,
+  "sec_per_rep_lrt": 3.5079077291488647,
+  "lrt_null_slopes_at_boundary_per_rep": 3.6266666666666665,
+  "reps": 150
+ },
+ "B Errors t3": {
+  "fdr": {
+   "SlopeMirror (self-normalised)": 0.06155555555555555,
+   "SlopeMirror (Gaussian p-value)": 0.05377777777777778,
+   "Swamy": 0.07466666666666666,
+   "LRT (chi-bar-square)": 0.06388888888888888
+  },
+  "power": {
+   "SlopeMirror (self-normalised)": 0.6955555555555555,
+   "SlopeMirror (Gaussian p-value)": 0.7666666666666667,
+   "Swamy": 0.9355555555555558,
+   "LRT (chi-bar-square)": 0.9222222222222223
+  },
+  "sec_per_rep_slopemirror": 0.0037355661392211915,
+  "sec_per_rep_lrt": 3.517066659927368,
+  "lrt_null_slopes_at_boundary_per_rep": 3.6333333333333333,
+  "reps": 150
+ },
+ "C Within-cluster heteroscedasticity": {
+  "fdr": {
+   "SlopeMirror (self-normalised)": 0.06366666666666668,
+   "SlopeMirror (Gaussian p-value)": 0.017666666666666667,
+   "Swamy": 0.08966666666666666,
+   "LRT (chi-bar-square)": 0.06633333333333333
+  },
+  "power": {
+   "SlopeMirror (self-normalised)": 0.7222222222222223,
+   "SlopeMirror (Gaussian p-value)": 0.7088888888888889,
+   "Swamy": 0.9422222222222221,
+   "LRT (chi-bar-square)": 0.9377777777777777
+  },
+  "sec_per_rep_slopemirror": 0.0035457706451416018,
+  "sec_per_rep_lrt": 3.288858618736267,
+  "lrt_null_slopes_at_boundary_per_rep": 3.7066666666666666,
+  "reps": 150
+ },
+ "D Cluster heteroscedasticity": {
+  "fdr": {
+   "SlopeMirror (self-normalised)": 0.057999999999999996,
+   "SlopeMirror (Gaussian p-value)": 0.20669841269841266,
+   "Swamy": 0.16836507936507933,
+   "LRT (chi-bar-square)": 0.1552222222222222
+  },
+  "power": {
+   "SlopeMirror (self-normalised)": 0.4866666666666667,
+   "SlopeMirror (Gaussian p-value)": 0.7422222222222223,
+   "Swamy": 0.9133333333333333,
+   "LRT (chi-bar-square)": 0.9088888888888887
+  },
+  "sec_per_rep_slopemirror": 0.0035277303059895833,
+  "sec_per_rep_lrt": 3.298932693799337,
+  "lrt_null_slopes_at_boundary_per_rep": 3.6933333333333334,
+  "reps": 150
+ },
+ "E Global null + cluster heteroscedasticity": {
+  "fdr": {
+   "SlopeMirror (self-normalised)": 0.07333333333333333,
+   "SlopeMirror (Gaussian p-value)": 0.38666666666666666,
+   "Swamy": 0.4066666666666667,
+   "LRT (chi-bar-square)": 0.4066666666666667
+  },
+  "power": {
+   "SlopeMirror (self-normalised)": 0.0,
+   "SlopeMirror (Gaussian p-value)": 0.0,
+   "Swamy": 0.0,
+   "LRT (chi-bar-square)": 0.0
+  },
+  "sec_per_rep_slopemirror": 0.0035827827453613283,
+  "sec_per_rep_lrt": 2.745981246630351,
+  "lrt_null_slopes_at_boundary_per_rep": 5.173333333333333,
+  "reps": 150
+ }
+}

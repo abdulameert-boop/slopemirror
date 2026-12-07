@@ -1,0 +1,72 @@
+{
+ "A Gaussian homoscedastic": {
+  "SlopeMirror": {
+   "fdr": 0.058916666666666666,
+   "power": 0.6525
+  },
+  "Swamy-het (PY)": {
+   "fdr": 0.08066666666666666,
+   "power": 0.9475
+  }
+ },
+ "B Errors t3": {
+  "SlopeMirror": {
+   "fdr": 0.06866666666666667,
+   "power": 0.6975
+  },
+  "Swamy-het (PY)": {
+   "fdr": 0.05916666666666667,
+   "power": 0.9841666666666665
+  }
+ },
+ "C Within-cluster heteroscedasticity": {
+  "SlopeMirror": {
+   "fdr": 0.07205357142857143,
+   "power": 0.7225
+  },
+  "Swamy-het (PY)": {
+   "fdr": 0.0825,
+   "power": 0.9516666666666665
+  }
+ },
+ "D Between-cluster heteroscedasticity": {
+  "SlopeMirror": {
+   "fdr": 0.048666666666666664,
+   "power": 0.4916666666666667
+  },
+  "Swamy-het (PY)": {
+   "fdr": 0.076375,
+   "power": 1.0
+  }
+ },
+ "E Global null + between-cluster het.": {
+  "SlopeMirror": {
+   "fdr": 0.1,
+   "power": 0.0
+  },
+  "Swamy-het (PY)": {
+   "fdr": 0.1725,
+   "power": 0.0
+  }
+ },
+ "F Global null + within-cluster het.": {
+  "SlopeMirror": {
+   "fdr": 0.075,
+   "power": 0.0
+  },
+  "Swamy-het (PY)": {
+   "fdr": 0.135,
+   "power": 0.0
+  }
+ },
+ "G Global null + errors t3": {
+  "SlopeMirror": {
+   "fdr": 0.0825,
+   "power": 0.0
+  },
+  "Swamy-het (PY)": {
+   "fdr": 0.1325,
+   "power": 0.0
+  }
+ }
+}
