@@ -1,0 +1,158 @@
+{
+ "Unbalanced trials (60-400 per participant)": {
+  "SlopeMirror": {
+   "fdr": 0.063,
+   "power": null
+  },
+  "Robust test": {
+   "fdr": 0.13,
+   "power": null
+  },
+  "folds": [
+   4
+  ]
+ },
+ "Outliers (2% of trials, SD 6)": {
+  "SlopeMirror": {
+   "fdr": 0.093,
+   "power": null
+  },
+  "Robust test": {
+   "fdr": 0.123,
+   "power": null
+  },
+  "folds": [
+   4
+  ]
+ },
+ "Ex-Gaussian (skewed) errors": {
+  "SlopeMirror": {
+   "fdr": 0.067,
+   "power": null
+  },
+  "Robust test": {
+   "fdr": 0.123,
+   "power": null
+  },
+  "folds": [
+   4
+  ]
+ },
+ "Covariates correlated .8 (BY)": {
+  "SlopeMirror": {
+   "fdr": 0.027,
+   "power": null
+  },
+  "Robust test": {
+   "fdr": 0.063,
+   "power": null
+  },
+  "folds": [
+   4
+  ]
+ },
+ "Small sample (N = 15)": {
+  "SlopeMirror": {
+   "fdr": 0.04,
+   "power": null
+  },
+  "Robust test": {
+   "fdr": 0.143,
+   "power": null
+  },
+  "folds": [
+   4
+  ]
+ },
+ "Few trials (n = 40, K = 3)": {
+  "SlopeMirror": {
+   "fdr": 0.073,
+   "power": null
+  },
+  "Robust test": {
+   "fdr": 0.143,
+   "power": null
+  },
+  "folds": [
+   2
+  ]
+ },
+ "Many candidates (K = 20, n = 300)": {
+  "SlopeMirror": {
+   "fdr": 0.037,
+   "power": null
+  },
+  "Robust test": {
+   "fdr": 0.157,
+   "power": null
+  },
+  "folds": [
+   4
+  ]
+ },
+ "Fatigue: error variance grows over session + time covariate": {
+  "SlopeMirror": {
+   "fdr": 0.05,
+   "power": null
+  },
+  "Robust test": {
+   "fdr": 0.123,
+   "power": null
+  },
+  "folds": [
+   4
+  ]
+ },
+ "Error SD related to covariate levels": {
+  "SlopeMirror": {
+   "fdr": 0.043,
+   "power": null
+  },
+  "Robust test": {
+   "fdr": 0.137,
+   "power": null
+  },
+  "folds": [
+   4
+  ]
+ },
+ "Large random-intercept variance (SD 3)": {
+  "SlopeMirror": {
+   "fdr": 0.033,
+   "power": null
+  },
+  "Robust test": {
+   "fdr": 0.107,
+   "power": null
+  },
+  "folds": [
+   4
+  ]
+ },
+ "20% of trials missing at random": {
+  "SlopeMirror": {
+   "fdr": 0.043,
+   "power": null
+  },
+  "Robust test": {
+   "fdr": 0.123,
+   "power": null
+  },
+  "folds": [
+   4
+  ]
+ },
+ "Bimodal random slopes, 2 varying (power)": {
+  "SlopeMirror": {
+   "fdr": 0.045,
+   "power": 1.0
+  },
+  "Robust test": {
+   "fdr": 0.048,
+   "power": 1.0
+  },
+  "folds": [
+   4
+  ]
+ }
+}

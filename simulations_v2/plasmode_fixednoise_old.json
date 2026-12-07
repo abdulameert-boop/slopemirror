@@ -1,0 +1,164 @@
+{
+ "N=30, no slope varies": {
+  "SlopeMirror (default)": {
+   "fdr": 0.035,
+   "power": null,
+   "reps": 200
+  },
+  "SlopeMirror (2 blocks)": {
+   "fdr": 0.065,
+   "power": null,
+   "reps": 200
+  },
+  "Robust test": {
+   "fdr": 0.23,
+   "power": null,
+   "reps": 200
+  },
+  "LRT, participant-specific variances (plug-in)": {
+   "fdr": 0.09,
+   "power": null,
+   "reps": 100
+  },
+  "LRT, participant-specific variances (full ML)": {
+   "fdr": 0.12,
+   "power": null,
+   "reps": 100
+  }
+ },
+ "N=30, 3 varying slopes": {
+  "SlopeMirror (default)": {
+   "fdr": 0.066,
+   "power": 0.872,
+   "reps": 200
+  },
+  "SlopeMirror (2 blocks)": {
+   "fdr": 0.076,
+   "power": 0.868,
+   "reps": 200
+  },
+  "Robust test": {
+   "fdr": 0.103,
+   "power": 0.967,
+   "reps": 200
+  },
+  "LRT, participant-specific variances (plug-in)": {
+   "fdr": 0.025,
+   "power": 0.963,
+   "reps": 100
+  },
+  "LRT, participant-specific variances (full ML)": {
+   "fdr": 0.03,
+   "power": 0.963,
+   "reps": 100
+  }
+ },
+ "N=60, no slope varies": {
+  "SlopeMirror (default)": {
+   "fdr": 0.07,
+   "power": null,
+   "reps": 200
+  },
+  "SlopeMirror (2 blocks)": {
+   "fdr": 0.11,
+   "power": null,
+   "reps": 200
+  },
+  "Robust test": {
+   "fdr": 0.305,
+   "power": null,
+   "reps": 200
+  },
+  "LRT, participant-specific variances (plug-in)": {
+   "fdr": 0.05,
+   "power": null,
+   "reps": 100
+  },
+  "LRT, participant-specific variances (full ML)": {
+   "fdr": 0.05,
+   "power": null,
+   "reps": 100
+  }
+ },
+ "N=60, 3 varying slopes": {
+  "SlopeMirror (default)": {
+   "fdr": 0.067,
+   "power": 0.973,
+   "reps": 200
+  },
+  "SlopeMirror (2 blocks)": {
+   "fdr": 0.055,
+   "power": 0.963,
+   "reps": 200
+  },
+  "Robust test": {
+   "fdr": 0.086,
+   "power": 0.995,
+   "reps": 200
+  },
+  "LRT, participant-specific variances (plug-in)": {
+   "fdr": 0.049,
+   "power": 1.0,
+   "reps": 100
+  },
+  "LRT, participant-specific variances (full ML)": {
+   "fdr": 0.052,
+   "power": 1.0,
+   "reps": 100
+  }
+ },
+ "N=120, no slope varies": {
+  "SlopeMirror (default)": {
+   "fdr": 0.15,
+   "power": null,
+   "reps": 200
+  },
+  "SlopeMirror (2 blocks)": {
+   "fdr": 0.145,
+   "power": null,
+   "reps": 200
+  },
+  "Robust test": {
+   "fdr": 0.385,
+   "power": null,
+   "reps": 200
+  },
+  "LRT, participant-specific variances (plug-in)": {
+   "fdr": 0.15,
+   "power": null,
+   "reps": 100
+  },
+  "LRT, participant-specific variances (full ML)": {
+   "fdr": 0.13,
+   "power": null,
+   "reps": 100
+  }
+ },
+ "N=120, 3 varying slopes": {
+  "SlopeMirror (default)": {
+   "fdr": 0.106,
+   "power": 1.0,
+   "reps": 200
+  },
+  "SlopeMirror (2 blocks)": {
+   "fdr": 0.086,
+   "power": 0.998,
+   "reps": 200
+  },
+  "Robust test": {
+   "fdr": 0.106,
+   "power": 1.0,
+   "reps": 200
+  },
+  "LRT, participant-specific variances (plug-in)": {
+   "fdr": 0.039,
+   "power": 1.0,
+   "reps": 100
+  },
+  "LRT, participant-specific variances (full ML)": {
+   "fdr": 0.044,
+   "power": 1.0,
+   "reps": 100
+  }
+ }
+}

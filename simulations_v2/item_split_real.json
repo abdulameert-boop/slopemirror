@@ -1,0 +1,134 @@
+{
+ "ELP": {
+  "Log_Freq_HAL": {
+   "Z_block": 13.26,
+   "Z_item": 14.51,
+   "Z_multi": 13.68,
+   "sel_block": true,
+   "sel_item": true,
+   "sel_multi": true
+  },
+  "Length": {
+   "Z_block": 10.95,
+   "Z_item": 12.45,
+   "Z_multi": 11.55,
+   "sel_block": true,
+   "sel_item": true,
+   "sel_multi": true
+  },
+  "OrthoN_ELP": {
+   "Z_block": 7.58,
+   "Z_item": 8.87,
+   "Z_multi": 7.49,
+   "sel_block": true,
+   "sel_item": true,
+   "sel_multi": true
+  },
+  "BigramMean": {
+   "Z_block": 5.72,
+   "Z_item": 6.14,
+   "Z_multi": 5.84,
+   "sel_block": true,
+   "sel_item": true,
+   "sel_multi": true
+  },
+  "Syllables": {
+   "Z_block": 10.0,
+   "Z_item": 10.63,
+   "Z_multi": 10.36,
+   "sel_block": true,
+   "sel_item": true,
+   "sel_multi": true
+  },
+  "PrevNonword": {
+   "Z_block": 10.58,
+   "Z_item": 9.8,
+   "Z_multi": 9.69,
+   "sel_block": true,
+   "sel_item": true,
+   "sel_multi": true
+  },
+  "PlaceboItem": {
+   "Z_block": -0.74,
+   "Z_item": -1.33,
+   "Z_multi": -0.62,
+   "sel_block": false,
+   "sel_item": false,
+   "sel_multi": false
+  },
+  "PlaceboTrial": {
+   "Z_block": -0.17,
+   "Z_item": 0.75,
+   "Z_multi": -0.14,
+   "sel_block": false,
+   "sel_item": false,
+   "sel_multi": false
+  }
+ },
+ "BLP": {
+  "LogFreq": {
+   "Z_block": 4.32,
+   "Z_item": 4.64,
+   "Z_multi": 4.4,
+   "sel_block": true,
+   "sel_item": true,
+   "sel_multi": true
+  },
+  "Length": {
+   "Z_block": 2.87,
+   "Z_item": 3.03,
+   "Z_multi": 2.96,
+   "sel_block": true,
+   "sel_item": true,
+   "sel_multi": true
+  },
+  "OrthoN": {
+   "Z_block": 3.5,
+   "Z_item": 4.11,
+   "Z_multi": 3.98,
+   "sel_block": true,
+   "sel_item": true,
+   "sel_multi": true
+  },
+  "LogBigram": {
+   "Z_block": 4.41,
+   "Z_item": 4.85,
+   "Z_multi": 4.45,
+   "sel_block": true,
+   "sel_item": true,
+   "sel_multi": true
+  },
+  "Syllables": {
+   "Z_block": 3.73,
+   "Z_item": 3.82,
+   "Z_multi": 3.57,
+   "sel_block": true,
+   "sel_item": true,
+   "sel_multi": true
+  },
+  "PrevNonword": {
+   "Z_block": 4.73,
+   "Z_item": 5.32,
+   "Z_multi": 5.14,
+   "sel_block": true,
+   "sel_item": true,
+   "sel_multi": true
+  },
+  "PlaceboItem": {
+   "Z_block": 0.83,
+   "Z_item": 0.36,
+   "Z_multi": -0.23,
+   "sel_block": false,
+   "sel_item": false,
+   "sel_multi": false
+  },
+  "PlaceboTrial": {
+   "Z_block": -1.2,
+   "Z_item": -0.39,
+   "Z_multi": -0.49,
+   "sel_block": false,
+   "sel_item": false,
+   "sel_multi": false
+  }
+ }
+}

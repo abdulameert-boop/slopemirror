@@ -1,0 +1,162 @@
+{
+ "ELP": {
+  "folds_default": 4,
+  "full": {
+   "Log_Freq_HAL": {
+    "Z_default": 14.84,
+    "sel_default": true,
+    "Z_2block": 13.89,
+    "Z_item": 15.14,
+    "sel_item": true,
+    "stability": 1.0
+   },
+   "Length": {
+    "Z_default": 12.32,
+    "sel_default": true,
+    "Z_2block": 11.2,
+    "Z_item": 12.76,
+    "sel_item": true,
+    "stability": 1.0
+   },
+   "OrthoN_ELP": {
+    "Z_default": 8.97,
+    "sel_default": true,
+    "Z_2block": 8.66,
+    "Z_item": 9.82,
+    "sel_item": true,
+    "stability": 1.0
+   },
+   "BigramMean": {
+    "Z_default": 7.46,
+    "sel_default": true,
+    "Z_2block": 6.81,
+    "Z_item": 7.61,
+    "sel_item": true,
+    "stability": 1.0
+   },
+   "Syllables": {
+    "Z_default": 11.93,
+    "sel_default": true,
+    "Z_2block": 11.04,
+    "Z_item": 11.67,
+    "sel_item": true,
+    "stability": 1.0
+   },
+   "PrevNonword": {
+    "Z_default": 10.44,
+    "sel_default": true,
+    "Z_2block": 11.11,
+    "Z_item": 11.02,
+    "sel_item": true,
+    "stability": 1.0
+   },
+   "PlaceboItem": {
+    "Z_default": -1.66,
+    "sel_default": false,
+    "Z_2block": -1.26,
+    "Z_item": -1.35,
+    "sel_item": false,
+    "stability": 0.0
+   },
+   "PlaceboTrial": {
+    "Z_default": 0.58,
+    "sel_default": false,
+    "Z_2block": 0.35,
+    "Z_item": 1.29,
+    "sel_item": false,
+    "stability": 0.24
+   }
+  },
+  "subsamples_SM": {
+   "30": {
+    "Log_Freq_HAL": 1.0,
+    "Length": 0.945,
+    "OrthoN_ELP": 0.63,
+    "BigramMean": 0.495,
+    "Syllables": 0.91,
+    "PrevNonword": 0.95,
+    "PlaceboItem": 0.035,
+    "PlaceboTrial": 0.095
+   },
+   "60": {
+    "Log_Freq_HAL": 1.0,
+    "Length": 1.0,
+    "OrthoN_ELP": 0.93,
+    "BigramMean": 0.82,
+    "Syllables": 0.995,
+    "PrevNonword": 0.995,
+    "PlaceboItem": 0.03,
+    "PlaceboTrial": 0.07
+   }
+  }
+ },
+ "BLP": {
+  "folds_default": 4,
+  "full": {
+   "LogFreq": {
+    "Z_default": 4.01,
+    "sel_default": true,
+    "Z_2block": 3.66,
+    "Z_item": 3.94,
+    "sel_item": true,
+    "stability": 1.0
+   },
+   "Length": {
+    "Z_default": 3.54,
+    "sel_default": true,
+    "Z_2block": 3.23,
+    "Z_item": 3.49,
+    "sel_item": true,
+    "stability": 1.0
+   },
+   "OrthoN": {
+    "Z_default": 4.09,
+    "sel_default": true,
+    "Z_2block": 3.73,
+    "Z_item": 4.26,
+    "sel_item": true,
+    "stability": 1.0
+   },
+   "LogBigram": {
+    "Z_default": 4.71,
+    "sel_default": true,
+    "Z_2block": 4.42,
+    "Z_item": 4.98,
+    "sel_item": true,
+    "stability": 1.0
+   },
+   "Syllables": {
+    "Z_default": 3.82,
+    "sel_default": true,
+    "Z_2block": 3.77,
+    "Z_item": 3.8,
+    "sel_item": true,
+    "stability": 1.0
+   },
+   "PrevNonword": {
+    "Z_default": 5.19,
+    "sel_default": true,
+    "Z_2block": 4.71,
+    "Z_item": 5.3,
+    "sel_item": true,
+    "stability": 1.0
+   },
+   "PlaceboItem": {
+    "Z_default": 0.4,
+    "sel_default": false,
+    "Z_2block": 1.37,
+    "Z_item": 0.23,
+    "sel_item": false,
+    "stability": 0.1
+   },
+   "PlaceboTrial": {
+    "Z_default": 0.35,
+    "sel_default": false,
+    "Z_2block": -0.92,
+    "Z_item": 0.05,
+    "sel_item": false,
+    "stability": 0.0
+   }
+  }
+ }
+}

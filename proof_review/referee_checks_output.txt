@@ -1,0 +1,43 @@
+
+[C1] Null symmetry, version S, non-orthogonal designs (all K slopes null)
+  e=normal clusterhet=False N= 50: P(W>0)=0.487 KS-sym p(W1)=0.18 KS-sym p(Z1)=0.29 size(Z>1.645)=0.050 corr(W1,W2)=0.038
+  e=normal clusterhet=False N=200: P(W>0)=0.487 KS-sym p(W1)=0.38 KS-sym p(Z1)=0.48 size(Z>1.645)=0.047 corr(W1,W2)=-0.028
+  e=t3     clusterhet=True  N= 50: P(W>0)=0.499 KS-sym p(W1)=0.94 KS-sym p(Z1)=0.99 size(Z>1.645)=0.042 corr(W1,W2)=-0.062
+  e=t3     clusterhet=True  N=200: P(W>0)=0.490 KS-sym p(W1)=0.93 KS-sym p(Z1)=0.88 size(Z>1.645)=0.046 corr(W1,W2)=-0.011
+  e=hetero clusterhet=True  N= 50: P(W>0)=0.497 KS-sym p(W1)=0.05 KS-sym p(Z1)=0.05 size(Z>1.645)=0.051 corr(W1,W2)=0.027
+  e=hetero clusterhet=True  N=200: P(W>0)=0.504 KS-sym p(W1)=0.11 KS-sym p(Z1)=0.27 size(Z>1.645)=0.050 corr(W1,W2)=0.024
+
+[C2] Prop A.4 mean under alternative, fixed designs (conditional on D), sigma_k^2=0.5
+  pi1!=pi2=w : MC E[T]=0.4342 (se 0.0011); A.4 formula=0.4331; closed form s2(1-sum w^2)=0.4331; algorithm line-74 with pi=w: 0.4331; with pi=pi1: 0.4648
+  pi2=uniform: MC E[T]=0.4627 (se 0.0012); A.4 formula=0.4614
+
+[C3] Prop A.5 null variance, fixed designs, Gaussian errors sigma^2=1
+  N=  8: MC Var(T)=1.476e-02; trace formula=1.469e-02; approx sum w^2 v1 v2=1.937e-02 (rel. err +0.319; max pi=0.451)
+  N= 40: MC Var(T)=1.390e-03; trace formula=1.402e-03; approx sum w^2 v1 v2=1.473e-03 (rel. err +0.051; max pi=0.107)
+
+[C4] Version F with pooled estimated sigma^2 (homoscedastic Gaussian, null slope)
+  n= 4 N= 100: Var(Z)=1.144 (predicted 1+1/(2(n-d))=1.250); size(Z>1.645)=0.068
+  n= 4 N=1000: Var(Z)=1.202 (predicted 1+1/(2(n-d))=1.250); size(Z>1.645)=0.068
+  n= 6 N= 100: Var(Z)=1.094 (predicted 1+1/(2(n-d))=1.125); size(Z>1.645)=0.055
+  n= 6 N=1000: Var(Z)=1.122 (predicted 1+1/(2(n-d))=1.125); size(Z>1.645)=0.063
+  n=20 N= 100: Var(Z)=1.054 (predicted 1+1/(2(n-d))=1.028); size(Z>1.645)=0.061
+  n=20 N=1000: Var(Z)=1.047 (predicted 1+1/(2(n-d))=1.028); size(Z>1.645)=0.055
+
+[C5] Version F, cluster-specific sigma_i^2 correlated with n_i (outside A2-F, but algorithm claims default SN is robust)
+  N=100: size(Z>1.645) F=0.031  S=0.061
+  N=400: size(Z>1.645) F=0.029  S=0.052
+
+[C6] Is Gaussianity needed in Thm A.2? Generic orthogonal design, iid symmetric non-Gaussian errors
+  uniform           : E[e1 e2^3]=+0.06545 (se 0.00165); theory kappa4*sum l1 l2^3=+0.06322 (must be 0 under the flip e1->-e1)
+  Rademacher+jitter : E[e1 e2^3]=+0.10566 (se 0.00110); theory kappa4*sum l1 l2^3=+0.10466 (must be 0 under the flip e1->-e1)
+  normal            : E[e1 e2^3]=+0.00394 (se 0.00273); theory kappa4*sum l1 l2^3=-0.00005 (must be 0 under the flip e1->-e1)
+
+[C7] Orthogonal (block-split Hadamard) design, Gaussian: null W signs independent?
+  corr(sign W1, sign W2)=-0.004, corr(sign W1, |W2|)=-0.005, P(W>0)=0.501
+
+[C8] Self-normalised Z at small N (S, t3 errors, cluster het): KS distance to N(0,1) and oracle BE bound
+  N=20: KS(Z, N(0,1))=0.067; oracle bound 0.56*E[max c]=0.426; size=0.042
+  N=50: KS(Z, N(0,1))=0.045; oracle bound 0.56*E[max c]=0.386; size=0.047
+[C9] corr 0.9 design, both slopes null: corr(W1,W2)=0.662, P(W1>0,W2>0)=0.364 (1/4 if flip-sign held)
+[C10] F, sigma larger in SMALL clusters, N=100: size(Z>1.645)=0.094
+[C10] F, sigma larger in SMALL clusters, N=400: size(Z>1.645)=0.146

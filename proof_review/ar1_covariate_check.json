@@ -1,0 +1,14 @@
+{
+ "iid phi=0.0 interleave": 0.049,
+ "iid phi=0.0 block": 0.046,
+ "iid phi=0.5 interleave": 0.058,
+ "iid phi=0.5 block": 0.045,
+ "drift phi=0.0 interleave": 0.047,
+ "drift phi=0.0 block": 0.048,
+ "drift phi=0.5 interleave": 0.999,
+ "drift phi=0.5 block": 0.027,
+ "blocks phi=0.0 interleave": 0.054,
+ "blocks phi=0.0 block": 0.053,
+ "blocks phi=0.5 interleave": 0.997,
+ "blocks phi=0.5 block": 0.047
+}

@@ -1,0 +1,92 @@
+{
+ "A typical design, 2 varying (N=60, n=200, K=4)": {
+  "SM (2 blocks)": {
+   "fdr": 0.05,
+   "power": 0.656
+  },
+  "SM (4 blocks)": {
+   "fdr": 0.03,
+   "power": 0.689
+  },
+  "Robust test": {
+   "fdr": 0.045,
+   "power": 0.93
+  },
+  "Leave-out (full data)": {
+   "fdr": 0.03,
+   "power": 0.828
+  }
+ },
+ "B same, heteroscedastic": {
+  "SM (2 blocks)": {
+   "fdr": 0.051,
+   "power": 0.775
+  },
+  "SM (4 blocks)": {
+   "fdr": 0.032,
+   "power": 0.81
+  },
+  "Robust test": {
+   "fdr": 0.051,
+   "power": 0.989
+  },
+  "Leave-out (full data)": {
+   "fdr": 0.017,
+   "power": 0.733
+  }
+ },
+ "C global null, heteroscedastic": {
+  "SM (2 blocks)": {
+   "fdr": 0.055,
+   "power": null
+  },
+  "SM (4 blocks)": {
+   "fdr": 0.04,
+   "power": null
+  },
+  "Robust test": {
+   "fdr": 0.113,
+   "power": null
+  },
+  "Leave-out (full data)": {
+   "fdr": 0.007,
+   "power": null
+  }
+ },
+ "D global null, t3": {
+  "SM (2 blocks)": {
+   "fdr": 0.09,
+   "power": null
+  },
+  "SM (4 blocks)": {
+   "fdr": 0.06,
+   "power": null
+  },
+  "Robust test": {
+   "fdr": 0.122,
+   "power": null
+  },
+  "Leave-out (full data)": {
+   "fdr": 0.03,
+   "power": null
+  }
+ },
+ "E global null, AR(1) + time-ordered covariate": {
+  "SM (2 blocks)": {
+   "fdr": 0.128,
+   "power": null
+  },
+  "SM (4 blocks)": {
+   "fdr": 0.058,
+   "power": null
+  },
+  "Robust test": {
+   "fdr": 1.0,
+   "power": null
+  },
+  "Leave-out (full data)": {
+   "fdr": 1.0,
+   "power": null
+  }
+ }
+}
